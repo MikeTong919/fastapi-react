@@ -1,5 +1,7 @@
 # FastAPI + React · ![build](https://github.com/Buuntu/fastapi-react/workflows/build/badge.svg) [![license](https://img.shields.io/github/license/peaceiris/actions-gh-pages.svg)](LICENSE) [![Dependabot Status](https://img.shields.io/badge/Dependabot-active-brightgreen.svg)](https://dependabot.com)
 
+> **Credit:** This repository is a copy of [Buuntu/fastapi-react](https://github.com/Buuntu/fastapi-react). All credit for the original work goes to its authors and contributors.
+
 <div>
 <img src="assets/fastapi-logo.png" alt="fastapi-logo" height="60" /> <img
 src="assets/react-logo.png" alt="react-logo" height="60" /> &nbsp; &nbsp; <img
